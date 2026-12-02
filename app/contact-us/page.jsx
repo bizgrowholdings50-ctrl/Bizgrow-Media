@@ -1,6 +1,7 @@
 "use client";
 import React, { useState } from "react";
 import Image from "next/image";
+import Script from "next/script";
 import {
   Mail,
   Phone,
@@ -173,6 +174,7 @@ const ContactPage = () => {
           <div className="lg:col-span-7 relative">
             <FadeIn direction="up">
               <div className="bg-white dark:bg-gray-800 rounded-[3.5rem] p-8 md:p-12 border border-gray-200 dark:border-white/10 shadow-2xl">
+                {/*
                 {status === "success" ? (
                   <motion.div
                     initial={{ scale: 0.9 }}
@@ -187,7 +189,7 @@ const ContactPage = () => {
                       Thank you! Our team will contact you shortly.
                     </p>
 
-                    {/* WhatsApp Button */}
+                */}{/* WhatsApp Button */}{/*
                     <button
                       onClick={() => {
                         const waMsg = `*New Inquiry from Website*%0A%0A
@@ -408,7 +410,7 @@ const ContactPage = () => {
                       theme="dark"
                     />
 
-                    {/* Submit Button with Disabled State */}
+                    */}{/* Submit Button with Disabled State */}{/*
                     <button
                       disabled={!captchaToken || status === "sending"}
                       className={`group relative w-full py-6 text-white font-black rounded-2xl overflow-hidden transition-all shadow-xl active:scale-[0.98] ${
@@ -430,13 +432,42 @@ const ContactPage = () => {
                         />
                       </div>
 
-                      {/* Hover effect only active if button is enabled */}
+                      */}{/* Hover effect only active if button is enabled */}{/*
                       {captchaToken && (
                         <div className="absolute inset-0 bg-[#997819] translate-y-full group-hover:translate-y-0 transition-transform duration-500" />
                       )}
                     </button>
                   </form>
                 )}
+                */}
+                <iframe
+                  src="https://api.leadconnectorhq.com/widget/form/idjnKa5Z35MgvsEGbLP4"
+                  style={{
+                    width: "100%",
+                    height: "100%",
+                    border: "none",
+                    borderRadius: "8px",
+                  }}
+                  id="inline-idjnKa5Z35MgvsEGbLP4"
+                  data-layout="{'id':'INLINE'}"
+                  data-trigger-type="alwaysShow"
+                  data-trigger-value=""
+                  data-activation-type="alwaysActivated"
+                  data-activation-value=""
+                  data-deactivation-type="neverDeactivate"
+                  data-deactivation-value=""
+                  data-form-name="Inquiry Form"
+                  data-height="891"
+                  data-layout-iframe-id="inline-idjnKa5Z35MgvsEGbLP4"
+                  data-form-id="idjnKa5Z35MgvsEGbLP4"
+                  data-cookie-consent="true"
+                  data-cookie-consent-provider="auto"
+                  title="Inquiry Form"
+                />
+                <Script
+                  src="https://link.msgsndr.com/js/form_embed.js"
+                  strategy="afterInteractive"
+                />
               </div>
             </FadeIn>
           </div>
